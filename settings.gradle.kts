@@ -8,3 +8,15 @@ pluginManagement {
 }
 
 rootProject.name = "manhunt"
+
+include(
+    ":manhunt-core",
+    ":manhunt-items",
+    ":manhunt-runner",
+    ":manhunt-hunter",
+    ":manhunt-progress",
+    ":manhunt-world",
+    ":manhunt-lobby",
+    ":manhunt-match",
+    ":manhunt-plugin",
+)
